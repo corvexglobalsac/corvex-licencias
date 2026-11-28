@@ -1,14 +1,14 @@
 {
   "data": {
-    "generated": "2026-10-16T16:25:44.325909+00:00",
+    "generated": "2026-11-28T12:57:45.227049+00:00",
     "licenses": {
       "PRONATEL-OP-01": {
         "client": "PRONATEL",
-        "role": "admin",
-        "expiry": "2026-11-15",
+        "role": "operator",
+        "expiry": "2026-12-28",
         "revoked": false
       }
     }
   },
-  "sig": "6wEn80lVvzqhzZKzG+5qbVca9Os5hD2Ar/Z7voIBwfqa+OefmsWA53mtBV5kTjda/LGamXI+dkAxn/h0xZgiCQ=="
+  "sig": "7Ay2wGvi3J/Gt8YUL08F8O/2y+L+ZxR7FmseR5LKi0KvF2fp/TP2mJeBM4DeHhQns/qH+3vLw3vz2mFqU67ZDA=="
 }
